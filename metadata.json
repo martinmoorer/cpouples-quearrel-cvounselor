@@ -1,0 +1,8 @@
+{
+  "name": "Couple's Quarrel Counselor",
+  "description": "An AI-powered application to mediate disagreements, declare a winner, and keep score in the 'Couples Olympics'.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
